@@ -1,0 +1,47 @@
+{
+  "extends": "balanced",
+  "name": "light",
+  "description": "Минимум вмешательства: убирает рекламные приложения и телеметрию, остальное не трогает. Подходит как первая сборка.",
+
+  "resetBase": false,
+
+  "removeApps": [
+    "Microsoft.Xbox*", "Microsoft.GamingApp",
+    "Microsoft.Copilot", "Clipchamp.Clipchamp", "Microsoft.Bing*",
+    "Microsoft.MicrosoftSolitaireCollection", "Microsoft.Getstarted", "Microsoft.MicrosoftOfficeHub",
+    "Microsoft.549981C3F5F10",
+    "Disney*", "SpotifyAB*", "*Netflix*", "AmazonVideo*", "Facebook*", "*Instagram*", "*TikTok*",
+    "*king.com*", "*Candy*", "*LinkedIn*", "*Twitter*", "*Duolingo*", "*PrimeVideo*", "*Hulu*"
+  ],
+
+  "removeOneDrive": false,
+  "removeCapabilities": [],
+
+  "disableServices": [ "DiagTrack", "dmwappushservice" ],
+  "disableServicesSsd": [],
+
+  "removeTaskFolders": [
+    "Application Experience",
+    "Customer Experience Improvement Program"
+  ],
+
+  "tweaks": {
+    "cleanTaskbar": false,
+    "noGameBar": false,
+    "freeReservedStorage": false,
+    "fasterStartup": false,
+    "fastShutdown": false,
+    "explorerThisPC": false,
+    "taskbarAlignLeft": false,
+    "numLockOn": false,
+    "noStickyKeysPrompt": false,
+    "noDeviceEncryption": false,
+    "updates": {
+      "mode": "default",
+      "activeHoursStart": 8,
+      "activeHoursEnd": 23,
+      "noAutoReboot": true,
+      "excludeDrivers": false
+    }
+  }
+}

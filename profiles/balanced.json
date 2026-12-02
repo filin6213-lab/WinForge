@@ -1,0 +1,38 @@
+{
+  "extends": "extreme",
+  "name": "balanced",
+  "description": "Золотая середина: мусор и телеметрия удалены, но Store, Фото, Калькулятор, Paint, Edge и WebView2 остаются.",
+
+  "removeApps": [
+    "Microsoft.Xbox*", "Microsoft.GamingApp",
+    "MSTeams", "MicrosoftTeams", "Microsoft.OutlookForWindows", "Microsoft.SkypeApp",
+    "Microsoft.Copilot", "Clipchamp.Clipchamp", "Microsoft.Bing*",
+    "Microsoft.MicrosoftSolitaireCollection", "Microsoft.Zune*", "Microsoft.People",
+    "Microsoft.GetHelp", "Microsoft.Getstarted", "Microsoft.YourPhone", "MicrosoftWindows.CrossDevice",
+    "Microsoft.WindowsFeedbackHub", "Microsoft.MixedReality.Portal", "Microsoft.WindowsMaps",
+    "Microsoft.MicrosoftOfficeHub", "Microsoft.PowerAutomateDesktop", "Microsoft.Windows.DevHome",
+    "MicrosoftWindows.Client.WebExperience", "Microsoft.549981C3F5F10",
+    "Microsoft.3DBuilder", "Microsoft.Microsoft3DViewer", "Microsoft.Print3D",
+    "Microsoft.WindowsCommunicationsApps", "Microsoft.OneConnect", "Microsoft.Wallet",
+    "Disney*", "SpotifyAB*", "*Netflix*", "AmazonVideo*", "Facebook*", "*Instagram*", "*TikTok*",
+    "*king.com*", "*Candy*", "*LinkedIn*", "*Twitter*", "*Duolingo*", "*PrimeVideo*", "*Hulu*"
+  ],
+
+  "removeEdge": false,
+  "removeWebView2": false,
+
+  "removeCapabilities": [
+    "Browser.InternetExplorer",
+    "App.StepsRecorder"
+  ],
+
+  "disableServices": [
+    "DiagTrack", "dmwappushservice",
+    "XblAuthManager", "XblGameSave", "XboxGipSvc", "XboxNetApiSvc",
+    "MapsBroker", "RetailDemo", "WerSvc"
+  ],
+
+  "tweaks": {
+    "noWebSearch": true
+  }
+}

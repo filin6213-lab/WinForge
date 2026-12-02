@@ -1,0 +1,95 @@
+{
+  "name": "extreme",
+  "description": "Максимум чистоты: без Store, Edge, WebView2, OneDrive, Xbox, Copilot, телеметрия = 0. Defender и Update остаются.",
+  "resetBase": true,
+
+  "removeApps": [
+    "Microsoft.WindowsStore", "Microsoft.StorePurchaseApp",
+    "Microsoft.Windows.Photos", "Microsoft.WindowsCalculator", "Microsoft.Paint", "Microsoft.MSPaint",
+    "MicrosoftWindows.Client.WebExperience", "Microsoft.WidgetsPlatformRuntime",
+    "MSTeams", "MicrosoftTeams", "Microsoft.OutlookForWindows", "Microsoft.SkypeApp",
+    "Microsoft.Xbox*", "Microsoft.GamingApp",
+    "Microsoft.Copilot", "Clipchamp.Clipchamp", "Microsoft.Bing*",
+    "Microsoft.MicrosoftSolitaireCollection", "Microsoft.Zune*", "Microsoft.People",
+    "Microsoft.GetHelp", "Microsoft.Getstarted", "Microsoft.YourPhone", "MicrosoftWindows.CrossDevice",
+    "Microsoft.WindowsFeedbackHub", "Microsoft.MixedReality.Portal", "Microsoft.WindowsMaps",
+    "Microsoft.WindowsAlarms", "Microsoft.Todos", "Microsoft.MicrosoftOfficeHub",
+    "Microsoft.MicrosoftStickyNotes", "Microsoft.PowerAutomateDesktop",
+    "Microsoft.WindowsSoundRecorder", "Microsoft.WindowsCamera",
+    "MicrosoftCorporationII.*", "Microsoft.549981C3F5F10", "Microsoft.Windows.DevHome",
+    "Microsoft.3DBuilder", "Microsoft.Microsoft3DViewer", "Microsoft.Print3D",
+    "Microsoft.WindowsCommunicationsApps", "Microsoft.OneConnect", "Microsoft.Wallet",
+    "Microsoft.Office.OneNote", "Microsoft.NetworkSpeedTest", "Microsoft.Messaging",
+    "Disney*", "SpotifyAB*", "*Netflix*", "AmazonVideo*", "Facebook*", "*Instagram*", "*TikTok*",
+    "*king.com*", "*Candy*", "*LinkedIn*", "*Twitter*", "*Duolingo*", "*PrimeVideo*", "*Hulu*"
+  ],
+  "keepApps": [],
+
+  "removeEdge": true,
+  "removeWebView2": true,
+  "removeOneDrive": true,
+
+  "removeCapabilities": [
+    "Browser.InternetExplorer",
+    "App.StepsRecorder",
+    "MathRecognizer",
+    "Microsoft.Windows.WordPad",
+    "App.Support.QuickAssist"
+  ],
+
+  "disableServices": [
+    "DiagTrack", "dmwappushservice",
+    "XblAuthManager", "XblGameSave", "XboxGipSvc", "XboxNetApiSvc",
+    "MapsBroker", "RetailDemo", "Fax", "WMPNetworkSvc", "WerSvc",
+    "diagnosticshub.standardcollector.service", "lfsvc", "WpcMonSvc", "wisvc"
+  ],
+  "disableServicesSsd": [ "SysMain" ],
+
+  "removeTaskFolders": [
+    "Application Experience",
+    "Customer Experience Improvement Program",
+    "Windows Error Reporting",
+    "Feedback",
+    "Maps",
+    "Autochk\\Proxy"
+  ],
+
+  "tweaks": {
+    "telemetryZero": true,
+    "privacy": true,
+    "noAdsAndSuggestions": true,
+    "noCopilotRecall": true,
+    "noWidgetsChat": true,
+    "noGameBar": true,
+    "noWebSearch": true,
+    "cleanTaskbar": true,
+    "noDeliveryOptimization": true,
+    "noDeviceEncryption": true,
+    "freeReservedStorage": true,
+    "fastShutdown": true,
+    "fasterStartup": true,
+    "showFileExtensions": true,
+    "showHiddenFiles": false,
+    "explorerThisPC": true,
+    "taskbarAlignLeft": true,
+    "darkMode": false,
+    "noStickyKeysPrompt": true,
+    "numLockOn": true,
+    "bypassNro": true,
+
+    "updates": {
+      "mode": "notify",
+      "noAutoReboot": true,
+      "activeHoursStart": 8,
+      "activeHoursEnd": 23,
+      "excludeDrivers": true,
+      "deferFeatureDays": 0,
+      "deferQualityDays": 0
+    },
+
+    "defender": {
+      "scanHour": 3,
+      "cloud": false
+    }
+  }
+}
